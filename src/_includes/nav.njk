@@ -1,24 +1,14 @@
-<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link" href="#main-content">{{ t.aria.skip }}</a>
 <header class="site-header" role="banner">
   <div class="container nav-inner">
-    <a href="{{ '/' if t.lang == 'en' else '/fa/' }}" class="nav-logo" aria-label="Vinova home">
-      <img src="/assets/images/logo-light.png" alt="Vinova" width="32" height="32">
+    <a href="{{ '/' | url }}" class="nav-logo" aria-label="{{ t.aria.home }}">
+      <img src="{{ '/assets/images/logo-light.png' | url }}" alt="Vinova" width="32" height="32">
       <span class="nav-wordmark">Vinova</span>
     </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav id="nav-menu" aria-label="Main navigation">
-      <ul role="list">
-        <li><a href="{{ '/services.html' if t.lang == 'en' else '/fa/services.html' }}">{{ t.nav.services }}</a></li>
-        <li><a href="{{ '/work.html' if t.lang == 'en' else '/fa/work.html' }}">{{ t.nav.work }}</a></li>
-        <li><a href="{{ '/partners.html' if t.lang == 'en' else '/fa/partners.html' }}">{{ t.nav.partners }}</a></li>
-        <li><a href="{{ '/about.html' if t.lang == 'en' else '/fa/about.html' }}">{{ t.nav.about }}</a></li>
-      </ul>
-    </nav>
+    <div class="nav-spacer"></div>
     <div class="nav-actions">
-      <a href="{{ '/fa/' if t.lang == 'en' else '/' }}" class="lang-switch" aria-label="Switch language">{{ t.nav.lang_switch }}</a>
-      <a href="{{ '/contact.html' if t.lang == 'en' else '/fa/contact.html' }}" class="btn btn-primary nav-cta">{{ t.nav.enquire }}</a>
+      <a href="{{ '/fa/' | url if lang == 'en' else '/' | url }}" class="lang-switch" aria-label="{{ t.aria.lang_switch }}">{{ t.nav.lang_switch }}</a>
+      <a href="#contact" class="btn btn-primary nav-cta">{{ t.nav.enquire }}</a>
     </div>
   </div>
 </header>

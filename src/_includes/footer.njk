@@ -1,32 +1,16 @@
 <footer class="site-footer" role="contentinfo">
-  <div class="container footer-inner">
+  <div class="container footer-inner-simple">
     <div class="footer-brand">
-      <a href="{{ '/' if t.lang == 'en' else '/fa/' }}" class="nav-logo" aria-label="Vinova home">
-        <img src="/assets/images/logo-light.png" alt="Vinova" width="28" height="28">
+      <a href="{{ '/' | url }}" class="nav-logo" aria-label="{{ t.aria.home }}">
+        <img src="{{ '/assets/images/logo-light.png' | url }}" alt="Vinova" width="28" height="28">
         <span class="nav-wordmark">Vinova</span>
       </a>
       <p class="footer-tagline">{{ t.footer.tagline }}</p>
       <p class="footer-location">{{ t.footer.location }}</p>
     </div>
-    <nav aria-label="Footer navigation">
-      <p class="footer-heading">{{ t.footer.links_heading }}</p>
-      <ul role="list">
-        <li><a href="{{ '/services.html' if t.lang == 'en' else '/fa/services.html' }}">{{ t.nav.services }}</a></li>
-        <li><a href="{{ '/work.html' if t.lang == 'en' else '/fa/work.html' }}">{{ t.nav.work }}</a></li>
-        <li><a href="{{ '/partners.html' if t.lang == 'en' else '/fa/partners.html' }}">{{ t.nav.partners }}</a></li>
-        <li><a href="{{ '/about.html' if t.lang == 'en' else '/fa/about.html' }}">{{ t.nav.about }}</a></li>
-        <li><a href="{{ '/contact.html' if t.lang == 'en' else '/fa/contact.html' }}">{{ t.nav.contact }}</a></li>
-      </ul>
+    <nav aria-label="{{ t.aria.nav_footer }}">
+      <a href="{{ '/fa/' | url if lang == 'en' else '/' | url }}" class="lang-switch">{{ t.nav.lang_switch }}</a>
     </nav>
-    <nav aria-label="Legal navigation">
-      <p class="footer-heading">{{ t.footer.legal_heading }}</p>
-      <ul role="list">
-        <li><a href="{{ '/privacy.html' if t.lang == 'en' else '/fa/privacy.html' }}">{{ t.footer.privacy }}</a></li>
-      </ul>
-    </nav>
-    <div class="footer-lang">
-      <a href="{{ '/fa/' if t.lang == 'en' else '/' }}" class="lang-switch">{{ t.nav.lang_switch }}</a>
-    </div>
   </div>
   <div class="footer-base">
     <div class="container">

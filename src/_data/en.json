@@ -2,21 +2,20 @@
   "lang": "en",
   "dir": "ltr",
   "locale": "en-GB",
+  "aria": {
+    "skip": "Skip to main content",
+    "home": "Vinova home",
+    "lang_switch": "Switch to Farsi",
+    "nav_footer": "Footer navigation",
+    "founder_placeholder": "Founder introduction — coming soon",
+    "partner_placeholder": "Partnership illustration"
+  },
   "nav": {
-    "services": "Services",
-    "work": "Work & Experience",
-    "partners": "For Partners",
-    "about": "About",
-    "contact": "Contact",
     "lang_switch": "فارسی",
-    "lang_switch_href": "/fa/",
     "enquire": "Start a conversation"
   },
   "footer": {
     "tagline": "A UK-based product design consultancy.",
-    "links_heading": "Pages",
-    "legal_heading": "Legal",
-    "privacy": "Privacy",
     "copyright": "© Vinova. All rights reserved.",
     "location": "United Kingdom"
   },
@@ -27,13 +26,13 @@
     "hero_h1": "Clearer digital experiences for complex products",
     "hero_body": "We help B2B software teams and ambitious businesses research, design and build products that work — without overcomplicating the process.",
     "hero_cta": "Start a conversation",
-    "hero_cta2": "See our work",
+    "hero_cta2": "How we work",
     "intro_label": "About",
     "intro_heading": "Founder-led. Specialist by design.",
     "intro_body": "Vinova is a product design consultancy based in the UK. We work directly with founders, product teams and businesses that need clear thinking applied to complex digital problems. Our engagements are small by design — focused, senior-led and genuinely collaborative.",
-    "intro_note": "Financial-software experience available on verified projects. AI experience design is a specialist capability; we do not claim to independently deliver every type of AI engineering.",
+    "intro_note": "Our work spans B2B software, fintech and AI-powered products. Engagements are senior-led and kept intentionally small.",
     "problems_label": "What we solve",
-    "problems_heading": "Where we tend to show up",
+    "problems_heading": "Where we can help",
     "problems": [
       {
         "title": "Products that grew faster than their UX",
@@ -82,13 +81,13 @@
       },
       {
         "title": "Design & Build Project",
-        "tag": "Most common",
+        "tag": "Defined scope",
         "body": "A defined scope with clear deliverables — from initial research through to a shipped design or built product. We work iteratively and keep you involved throughout."
       },
       {
         "title": "Ongoing Partnership",
         "tag": "For teams",
-        "body": "Embedded design support on a retained basis. We work alongside your team as a consistent design partner — available, responsive and already up to speed."
+        "body": "Ongoing design support on a retained basis. We work alongside your team as a consistent design partner — available, responsive and already up to speed."
       }
     ],
     "sectors_label": "Experience",
@@ -97,14 +96,12 @@
       "B2B software & SaaS",
       "Financial technology",
       "Professional services",
-      "E-commerce & retail",
-      "Healthcare & wellness",
-      "Hospitality & travel"
+      "E-commerce & retail"
     ],
     "partners_label": "Agency partnerships",
     "partners_heading": "We work with agencies too",
     "partners_body": "If you need a trusted design partner for client work — white-label or openly collaborative — we're set up for it. We're experienced at working within existing teams and respecting client relationships.",
-    "partners_cta": "Learn about partnering",
+    "partners_cta": "Get in touch",
     "process_label": "How we work",
     "process_heading": "A clear process, without the ceremony",
     "process": [
@@ -137,13 +134,13 @@
     "cta_label": "Ready to start?",
     "cta_heading": "Tell us about your project",
     "cta_body": "Whether you have a clear brief or just a problem worth solving, we're happy to have an initial conversation.",
-    "cta_btn": "Get in touch",
     "form_name": "Your name",
     "form_email": "Email address",
     "form_company": "Company (optional)",
     "form_message": "Tell us about your project",
     "form_submit": "Send message",
+    "form_notice": "Enquiries are being set up — this form is not yet active. Please check back soon.",
     "form_success": "Thank you — we'll be in touch shortly.",
-    "form_error": "Something went wrong. Please email us directly."
+    "form_error": "Something went wrong. Please try again later."
   }
 }

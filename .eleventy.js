@@ -2,6 +2,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addGlobalData("preview", true);
   return {
+    pathPrefix: "/vinova-preview/",
     dir: {
       input: "src",
       output: "_site",
