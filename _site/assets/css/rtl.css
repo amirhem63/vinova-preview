@@ -1,0 +1,34 @@
+/* RTL overrides — loaded only on Farsi pages */
+
+body {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Flip left-border accents */
+.service-card { border-inline-start: none; border-inline-end: 4px solid var(--purple); }
+.intro-note { border-inline-start: none; border-inline-end: 3px solid var(--mid); padding-inline-start: 0; padding-inline-end: 0.875rem; }
+.process-step { border-top: 3px solid var(--purple); }
+
+/* Nav layout direction */
+.nav-inner { flex-direction: row-reverse; }
+.site-header nav ul { flex-direction: row-reverse; }
+.nav-actions { flex-direction: row-reverse; }
+
+/* Footer */
+.footer-inner { direction: rtl; }
+
+/* Text alignment for free text */
+p, h1, h2, h3, label { text-align: right; }
+
+/* Form labels + inputs inherit direction */
+input, textarea { text-align: right; }
+
+/* hero ctas */
+.hero-ctas { flex-direction: row-reverse; justify-content: flex-end; }
+
+/* step numbers left in Farsi = visually right */
+.step-number { letter-spacing: 0; }
+
+/* Sections list pills keep their natural wrap */
+.sectors-list { justify-content: flex-end; }

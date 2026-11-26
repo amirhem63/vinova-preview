@@ -1,0 +1,168 @@
+<!-- 1. Hero: proposition + enquiry -->
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">{{ t.home.hero_eyebrow }}</p>
+      <h1 id="hero-heading">{{ t.home.hero_h1 }}</h1>
+      <p class="hero-body">{{ t.home.hero_body }}</p>
+      <div class="hero-ctas">
+        <a href="{{ '/contact.html' if t.lang == 'en' else '/fa/contact.html' }}" class="btn btn-primary">{{ t.home.hero_cta }}</a>
+        <a href="{{ '/work.html' if t.lang == 'en' else '/fa/work.html' }}" class="btn btn-ghost">{{ t.home.hero_cta2 }}</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-shape"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Founder intro / cleared evidence -->
+<section class="section-intro" aria-labelledby="intro-heading">
+  <div class="container">
+    <p class="section-label">{{ t.home.intro_label }}</p>
+    <div class="intro-grid">
+      <div>
+        <h2 id="intro-heading">{{ t.home.intro_heading }}</h2>
+        <p>{{ t.home.intro_body }}</p>
+        <p class="intro-note">{{ t.home.intro_note }}</p>
+      </div>
+      <div class="founder-card" aria-label="Founder placeholder">
+        <div class="placeholder-block placeholder-portrait" aria-label="Founder photo — pending clearance"></div>
+        <p class="placeholder-caption">Founder introduction — content pending clearance</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Problems we solve -->
+<section class="section-problems" aria-labelledby="problems-heading">
+  <div class="container">
+    <p class="section-label">{{ t.home.problems_label }}</p>
+    <h2 id="problems-heading">{{ t.home.problems_heading }}</h2>
+    <ul class="problems-grid" role="list">
+      {% for item in t.home.problems %}
+      <li class="problem-card">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.body }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<!-- 4. Services + engagement options -->
+<section class="section-services" aria-labelledby="services-heading">
+  <div class="container">
+    <p class="section-label">{{ t.home.services_label }}</p>
+    <h2 id="services-heading">{{ t.home.services_heading }}</h2>
+    <ul class="services-grid" role="list">
+      {% for svc in t.home.services %}
+      <li class="service-card">
+        <h3>{{ svc.title }}</h3>
+        <p>{{ svc.body }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="container engage-container">
+    <p class="section-label">{{ t.home.engage_label }}</p>
+    <h2 id="engage-heading">{{ t.home.engage_heading }}</h2>
+    <ul class="engage-grid" role="list">
+      {% for eng in t.home.engage %}
+      <li class="engage-card">
+        <span class="engage-tag">{{ eng.tag }}</span>
+        <h3>{{ eng.title }}</h3>
+        <p>{{ eng.body }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<!-- 5. Sectors -->
+<section class="section-sectors" aria-labelledby="sectors-heading">
+  <div class="container">
+    <p class="section-label">{{ t.home.sectors_label }}</p>
+    <h2 id="sectors-heading">{{ t.home.sectors_heading }}</h2>
+    <ul class="sectors-list" role="list">
+      {% for sector in t.home.sectors %}
+      <li>{{ sector }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<!-- 6. Agency + white-label partnerships -->
+<section class="section-partners" aria-labelledby="partners-heading">
+  <div class="container partners-inner">
+    <div>
+      <p class="section-label">{{ t.home.partners_label }}</p>
+      <h2 id="partners-heading">{{ t.home.partners_heading }}</h2>
+      <p>{{ t.home.partners_body }}</p>
+      <a href="{{ '/partners.html' if t.lang == 'en' else '/fa/partners.html' }}" class="btn btn-secondary">{{ t.home.partners_cta }}</a>
+    </div>
+    <div class="placeholder-block placeholder-wide" aria-label="Partnership visual — placeholder" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- 7. Process -->
+<section class="section-process" aria-labelledby="process-heading">
+  <div class="container">
+    <p class="section-label">{{ t.home.process_label }}</p>
+    <h2 id="process-heading">{{ t.home.process_heading }}</h2>
+    <ol class="process-list" role="list">
+      {% for step in t.home.process %}
+      <li class="process-step">
+        <span class="step-number" aria-hidden="true">{{ step.step }}</span>
+        <div>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.body }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<!-- 8. Final CTA + contact form (EN + FA) -->
+<section class="section-cta" aria-labelledby="cta-heading">
+  <div class="container cta-inner">
+    <div class="cta-text">
+      <p class="section-label">{{ t.home.cta_label }}</p>
+      <h2 id="cta-heading">{{ t.home.cta_heading }}</h2>
+      <p>{{ t.home.cta_body }}</p>
+    </div>
+    <form
+      class="contact-form"
+      action="https://formspree.io/f/REPLACE_WITH_YOUR_ID"
+      method="POST"
+      novalidate
+      aria-label="Contact form"
+    >
+      <!-- Honeypot: hidden from real users, catches bots -->
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="_language" value="{{ t.lang }}">
+      <div class="form-group">
+        <label for="form-name-{{ t.lang }}">{{ t.home.form_name }} <span aria-hidden="true">*</span></label>
+        <input type="text" id="form-name-{{ t.lang }}" name="name" required autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label for="form-email-{{ t.lang }}">{{ t.home.form_email }} <span aria-hidden="true">*</span></label>
+        <input type="email" id="form-email-{{ t.lang }}" name="email" required autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label for="form-company-{{ t.lang }}">{{ t.home.form_company }}</label>
+        <input type="text" id="form-company-{{ t.lang }}" name="company" autocomplete="organization">
+      </div>
+      <div class="form-group">
+        <label for="form-message-{{ t.lang }}">{{ t.home.form_message }} <span aria-hidden="true">*</span></label>
+        <textarea id="form-message-{{ t.lang }}" name="message" rows="5" required></textarea>
+      </div>
+      <div class="form-status" role="alert" aria-live="polite" hidden>
+        <p class="form-success">{{ t.home.form_success }}</p>
+        <p class="form-error">{{ t.home.form_error }}</p>
+      </div>
+      <button type="submit" class="btn btn-primary">{{ t.home.form_submit }}</button>
+    </form>
+  </div>
+</section>

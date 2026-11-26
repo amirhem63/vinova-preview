@@ -1,0 +1,149 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "locale": "en-GB",
+  "nav": {
+    "services": "Services",
+    "work": "Work & Experience",
+    "partners": "For Partners",
+    "about": "About",
+    "contact": "Contact",
+    "lang_switch": "فارسی",
+    "lang_switch_href": "/fa/",
+    "enquire": "Start a conversation"
+  },
+  "footer": {
+    "tagline": "A UK-based product design consultancy.",
+    "links_heading": "Pages",
+    "legal_heading": "Legal",
+    "privacy": "Privacy",
+    "copyright": "© Vinova. All rights reserved.",
+    "location": "United Kingdom"
+  },
+  "home": {
+    "meta_title": "Vinova — Product Design Consultancy",
+    "meta_desc": "We help businesses research, design and build clearer digital experiences. Specialist in B2B software, complex workflows and AI experience design.",
+    "hero_eyebrow": "Product & UX Design Consultancy",
+    "hero_h1": "Clearer digital experiences for complex products",
+    "hero_body": "We help B2B software teams and ambitious businesses research, design and build products that work — without overcomplicating the process.",
+    "hero_cta": "Start a conversation",
+    "hero_cta2": "See our work",
+    "intro_label": "About",
+    "intro_heading": "Founder-led. Specialist by design.",
+    "intro_body": "Vinova is a product design consultancy based in the UK. We work directly with founders, product teams and businesses that need clear thinking applied to complex digital problems. Our engagements are small by design — focused, senior-led and genuinely collaborative.",
+    "intro_note": "Financial-software experience available on verified projects. AI experience design is a specialist capability; we do not claim to independently deliver every type of AI engineering.",
+    "problems_label": "What we solve",
+    "problems_heading": "Where we tend to show up",
+    "problems": [
+      {
+        "title": "Products that grew faster than their UX",
+        "body": "Workflows built for ten users now serve thousands. We untangle complexity and create experiences that scale."
+      },
+      {
+        "title": "Internal tools that people avoid using",
+        "body": "Dashboard sprawl, unclear information hierarchy, no clear primary action. We redesign from the user back."
+      },
+      {
+        "title": "Websites that don't reflect the product",
+        "body": "Your product has evolved but your site still leads with outdated positioning. We align the two."
+      },
+      {
+        "title": "AI features that need a human layer",
+        "body": "You're shipping AI capabilities. We design the interaction model — how users understand, trust and control them."
+      }
+    ],
+    "services_label": "Services",
+    "services_heading": "What we do",
+    "services": [
+      {
+        "title": "Product & UX Design",
+        "body": "Research, strategy, information architecture, interaction design and usability testing for B2B software and complex digital products."
+      },
+      {
+        "title": "UI Design & Design Systems",
+        "body": "Component libraries, visual language and scalable design systems that keep teams consistent without slowing them down."
+      },
+      {
+        "title": "AI Experience Design",
+        "body": "Interaction models, transparency patterns and interface design for AI-powered features — where the experience layer matters as much as the model."
+      },
+      {
+        "title": "Scoped Website & Product Development",
+        "body": "Design and build for business websites and selected product features, delivered with trusted development collaborators."
+      }
+    ],
+    "engage_label": "How to work with us",
+    "engage_heading": "Ways to engage",
+    "engage": [
+      {
+        "title": "Product Review",
+        "tag": "Starting point",
+        "body": "A focused session reviewing your current product or website. We identify friction, gaps and opportunities, and return a written summary with prioritised recommendations."
+      },
+      {
+        "title": "Design & Build Project",
+        "tag": "Most common",
+        "body": "A defined scope with clear deliverables — from initial research through to a shipped design or built product. We work iteratively and keep you involved throughout."
+      },
+      {
+        "title": "Ongoing Partnership",
+        "tag": "For teams",
+        "body": "Embedded design support on a retained basis. We work alongside your team as a consistent design partner — available, responsive and already up to speed."
+      }
+    ],
+    "sectors_label": "Experience",
+    "sectors_heading": "Sectors we know well",
+    "sectors": [
+      "B2B software & SaaS",
+      "Financial technology",
+      "Professional services",
+      "E-commerce & retail",
+      "Healthcare & wellness",
+      "Hospitality & travel"
+    ],
+    "partners_label": "Agency partnerships",
+    "partners_heading": "We work with agencies too",
+    "partners_body": "If you need a trusted design partner for client work — white-label or openly collaborative — we're set up for it. We're experienced at working within existing teams and respecting client relationships.",
+    "partners_cta": "Learn about partnering",
+    "process_label": "How we work",
+    "process_heading": "A clear process, without the ceremony",
+    "process": [
+      {
+        "step": "01",
+        "title": "Listen & scope",
+        "body": "We start by understanding the problem, the users and the constraints. No templates — just the right questions."
+      },
+      {
+        "step": "02",
+        "title": "Research & frame",
+        "body": "User research, competitive review and a clear problem statement. We align on what we're solving before designing anything."
+      },
+      {
+        "step": "03",
+        "title": "Design & iterate",
+        "body": "Concepts, prototypes and feedback cycles. We work in the open and adjust based on what we learn."
+      },
+      {
+        "step": "04",
+        "title": "Build & ship",
+        "body": "Design handoff or full build with our development collaborators. We stay involved until it's live and working."
+      },
+      {
+        "step": "05",
+        "title": "Review & support",
+        "body": "Post-launch review, measurement and ongoing support where needed. We don't disappear at handoff."
+      }
+    ],
+    "cta_label": "Ready to start?",
+    "cta_heading": "Tell us about your project",
+    "cta_body": "Whether you have a clear brief or just a problem worth solving, we're happy to have an initial conversation.",
+    "cta_btn": "Get in touch",
+    "form_name": "Your name",
+    "form_email": "Email address",
+    "form_company": "Company (optional)",
+    "form_message": "Tell us about your project",
+    "form_submit": "Send message",
+    "form_success": "Thank you — we'll be in touch shortly.",
+    "form_error": "Something went wrong. Please email us directly."
+  }
+}
