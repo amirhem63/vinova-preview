@@ -12,7 +12,7 @@
   <link rel="icon" href="/vinova-preview/assets/images/logo-light.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bebas+Neue&family=Fragment+Mono&display=swap" rel="stylesheet">
   
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
   
@@ -21,32 +21,85 @@
 </head>
 <body class="lang-fa">
   <a class="skip-link" href="#main-content">رفتن به محتوای اصلی</a>
-<header class="site-header" role="banner">
+
+<header class="site-header" id="site-header" role="banner">
   <div class="container nav-inner">
+
     <a href="/vinova-preview/fa/" class="nav-logo" aria-label="صفحه اصلی وینووا">
       <img src="/vinova-preview/assets/images/logo-light.png" alt="Vinova" width="32" height="32">
       <span class="nav-wordmark">Vinova</span>
     </a>
+
     <nav id="nav-menu" aria-label="ناوبری اصلی">
       <ul role="list">
         <li><a href="#services">خدمات</a></li>
+        <li><a href="/vinova-preview/fa/work/">نمونه‌کارها</a></li>
         <li><a href="#process">نحوه کار ما</a></li>
         <li><a href="#contact">تماس</a></li>
       </ul>
     </nav>
+
     <div class="nav-actions">
       <a href="/vinova-preview/" class="lang-switch" aria-label="تغییر به انگلیسی">English</a>
       <a href="#contact" class="btn btn-primary nav-cta">شروع مکالمه</a>
     </div>
+
+    <button class="menu-toggle" id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="nav-overlay"
+            aria-label="باز کردن منو">
+      MENU
+    </button>
+
   </div>
 </header>
 
+<!-- Mobile nav overlay -->
+<div class="nav-overlay" id="nav-overlay"
+     role="dialog" aria-modal="true"
+     aria-label="ناوبری"
+     hidden>
+
+  <div class="nav-overlay-header">
+    <a href="/vinova-preview/fa/" class="nav-logo" aria-label="صفحه اصلی وینووا" id="overlay-logo-link">
+      <img src="/vinova-preview/assets/images/logo-light.png" alt="Vinova" width="32" height="32">
+      <span class="nav-wordmark">Vinova</span>
+    </a>
+    <button class="menu-close" id="menu-close"
+            aria-label="بستن منو">
+      CLOSE
+    </button>
+  </div>
+
+  <nav class="nav-overlay-nav" aria-label="ناوبری موبایل">
+    <ul role="list">
+      <li><a href="#services" class="overlay-link">خدمات</a></li>
+      <li><a href="/vinova-preview/fa/work/" class="overlay-link">نمونه‌کارها</a></li>
+      <li><a href="#process" class="overlay-link">نحوه کار ما</a></li>
+      <li><a href="#contact" class="overlay-link">تماس</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav-overlay-footer">
+    <a href="/vinova-preview/" class="lang-switch">English</a>
+    <a href="#contact" class="btn btn-primary overlay-cta">شروع مکالمه</a>
+  </div>
+
+</div>
+
   <main id="main-content">
     
-<!-- 1. Hero -->
+<!-- 1. Hero
+     NOTE: hero background image is on Framer CDN.
+     Confirm licensing clearance before launch. Replace with self-hosted asset. -->
 <section class="hero" aria-labelledby="hero-heading">
-  <div class="container hero-inner">
-    <div class="hero-text">
+  <div class="hero-bg"
+       style="background-image: url('https://framerusercontent.com/images/MRuoFuMbnw5FFImDwyAVxU4sYs.jpg');"
+       role="presentation"
+       aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-content">
       <p class="eyebrow">مشاوره طراحی محصول و UX</p>
       <h1 id="hero-heading">تجربه‌های دیجیتال شفاف‌تر برای محصولات پیچیده</h1>
       <p class="hero-body">ما به تیم‌های نرم‌افزاری B2B و کسب‌وکارهای بلندپرواز کمک می‌کنیم محصولاتی را تحقیق، طراحی و بسازند که واقعاً کار می‌کنند.</p>
@@ -54,9 +107,6 @@
         <a href="#contact" class="btn btn-primary">شروع مکالمه</a>
         <a href="#process" class="btn btn-ghost">نحوه کار ما</a>
       </div>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="hero-shape"></div>
     </div>
   </div>
 </section>
@@ -198,7 +248,43 @@
   </div>
 </section>
 
-<!-- 7. Process -->
+<!-- 7. Reviews — placeholder content, replace with real testimonials before launch -->
+<section class="section-reviews" aria-labelledby="reviews-heading">
+  <div class="container">
+    <p class="section-label">نظر مشتریان</p>
+    <h2 id="reviews-heading">به زبان خودشان</h2>
+    <p class="reviews-notice">محتوای موقت — قبل از انتشار با نظرات تأییدشده جایگزین شود</p>
+    <ul class="reviews-grid" role="list">
+      
+      <li class="review-card placeholder-review">
+        <p class="review-quote">وینووا به محصولی که سریع‌تر از طراحیش رشد کرده بود وضوح بخشید. سؤالات درستی پرسیدند، سریع حرکت کردند و چیزی ساختند که کاربران واقعاً می‌فهمیدند.</p>
+        <div class="review-attr">
+          <span class="review-name">مشتری الف</span>
+          <span class="review-role">مدیر محصول, نرم‌افزار B2B</span>
+        </div>
+      </li>
+      
+      <li class="review-card placeholder-review">
+        <p class="review-quote">همکاری با وینووا کاملاً مشارکتی بود. آن‌ها مشکلات کاربران ما را به همان جدیتی می‌گرفتند که ما می‌گرفتیم.</p>
+        <div class="review-attr">
+          <span class="review-name">مشتری ب</span>
+          <span class="review-role">هم‌بنیان‌گذار, فین‌تک</span>
+        </div>
+      </li>
+      
+      <li class="review-card placeholder-review">
+        <p class="review-quote">به یک شریک طراحی نیاز داشتیم که بتواند در کنار مهندسان ما کار کند بدون اینکه سرعت را کاهش دهد. وینووا از روز اول وارد فرآیند اسپرینت ما شد.</p>
+        <div class="review-attr">
+          <span class="review-name">مشتری ج</span>
+          <span class="review-role">مدیر فنی, پلتفرم SaaS</span>
+        </div>
+      </li>
+      
+    </ul>
+  </div>
+</section>
+
+<!-- 8. Process -->
 <section id="process" class="section-process" aria-labelledby="process-heading">
   <div class="container">
     <p class="section-label">نحوه کار ما</p>
@@ -249,7 +335,86 @@
   </div>
 </section>
 
-<!-- 8. Enquiry form -->
+<!-- 9. FAQ -->
+<section class="section-faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <p class="section-label">سؤالات متداول</p>
+    <h2 id="faq-heading">پرسش‌های رایج</h2>
+    <div class="faq-list" role="list">
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-1-fa">
+          <span>معمولاً روی پروژه‌های چه اندازه‌ای کار می‌کنید؟</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-1-fa"
+             role="region"
+             aria-label="معمولاً روی پروژه‌های چه اندازه‌ای کار می‌کنید؟">
+          <div class="faq-answer-inner">
+            <p>روی پروژه‌های هر اندازه‌ای کار می‌کنیم — از ممیزی‌های دو هفته‌ای متمرکز تا قراردادهای طراحی و ساخت چند ماهه. محدوده مناسب در اولین گفتگوی ما بر اساس نیاز واقعی مشکل تعیین می‌شود.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-2-fa">
+          <span>با استارتاپ‌های مرحله اولیه کار می‌کنید یا کسب‌وکارهای تثبیت‌شده؟</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-2-fa"
+             role="region"
+             aria-label="با استارتاپ‌های مرحله اولیه کار می‌کنید یا کسب‌وکارهای تثبیت‌شده؟">
+          <div class="faq-answer-inner">
+            <p>هر دو. هم با محصولات پیش از انتشار و هم با پلتفرم‌های بالغ در حال بازطراحی کار کرده‌ایم. مهم این است که مشکل به خوبی تعریف شده باشد و تیم متعهد به درست انجام دادن آن باشد.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-3-fa">
+          <span>آیا می‌توانید در کنار تیم توسعه موجود ما کار کنید؟</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-3-fa"
+             role="region"
+             aria-label="آیا می‌توانید در کنار تیم توسعه موجود ما کار کنید؟">
+          <div class="faq-answer-inner">
+            <p>بله — این نحوه اجرای اکثر پروژه‌های ما است. طراحی آماده برای توسعه‌دهنده ارائه می‌دهیم و در طول پیاده‌سازی حضور داریم تا چیزی در تحویل از بین نرود.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-4-fa">
+          <span>آیا بعد از پایان پروژه پشتیبانی مستمر ارائه می‌دهید؟</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-4-fa"
+             role="region"
+             aria-label="آیا بعد از پایان پروژه پشتیبانی مستمر ارائه می‌دهید؟">
+          <div class="faq-answer-inner">
+            <p>بله. ترتیب مشارکت مستمر ما دقیقاً برای این طراحی شده — پس از پایان پروژه اصلی به عنوان شریک طراحی در دسترس ادامه می‌دهیم.</p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- 10. Enquiry form -->
 <section id="contact" class="section-cta" aria-labelledby="cta-heading">
   <div class="container cta-inner">
     <div class="cta-text">
@@ -257,13 +422,7 @@
       <h2 id="cta-heading">درباره پروژه‌تان بگویید</h2>
       <p>چه یک بریف مشخص داشته باشید چه فقط یک مشکل ارزشمند برای حل، خوشحال می‌شویم گفتگوی اولیه‌ای داشته باشیم.</p>
     </div>
-    <form
-      class="contact-form"
-      action="#"
-      method="POST"
-      novalidate
-      aria-label="درباره پروژه‌تان بگویید"
-    >
+    <form class="contact-form" action="#" method="POST" novalidate aria-label="درباره پروژه‌تان بگویید">
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <div class="form-group">
         <label for="form-name-fa">نام شما <span aria-hidden="true">*</span></label>
@@ -293,6 +452,7 @@
   </main>
   <footer class="site-footer" role="contentinfo">
   <div class="container footer-inner-simple">
+
     <div class="footer-brand">
       <a href="/vinova-preview/fa/" class="nav-logo" aria-label="صفحه اصلی وینووا">
         <img src="/vinova-preview/assets/images/logo-light.png" alt="Vinova" width="28" height="28">
@@ -301,14 +461,17 @@
       <p class="footer-tagline">مشاوره طراحی محصول مستقر در بریتانیا.</p>
       <p class="footer-location">بریتانیا</p>
     </div>
+
     <nav aria-label="ناوبری پاورقی">
       <ul role="list">
         <li><a href="#services">خدمات</a></li>
+        <li><a href="/vinova-preview/fa/work/">نمونه‌کارها</a></li>
         <li><a href="#process">نحوه کار ما</a></li>
         <li><a href="#contact">تماس</a></li>
       </ul>
       <a href="/vinova-preview/" class="lang-switch">English</a>
     </nav>
+
   </div>
   <div class="footer-base">
     <div class="container">

@@ -5,15 +5,27 @@ body {
   text-align: right;
 }
 
-/* Flip left-border accents */
-.service-card { border-inline-start: none; border-inline-end: 4px solid var(--purple); }
-.intro-note { border-inline-start: none; border-inline-end: 3px solid var(--mid); padding-inline-start: 0; padding-inline-end: 0.875rem; }
+/* Flip left-border accents to right */
+.service-card {
+  border-inline-start: none;
+  border-inline-end: 4px solid var(--accent-red);
+}
+.intro-note {
+  border-inline-start: none;
+  border-inline-end: 3px solid var(--mid);
+  padding-inline-start: 0;
+  padding-inline-end: 0.875rem;
+}
+.process-step::before {
+  left: auto;
+  right: 0;
+}
 
 /* Nav layout — flip order */
-.nav-inner { flex-direction: row-reverse; }
+.nav-inner  { flex-direction: row-reverse; }
 .nav-actions { flex-direction: row-reverse; }
 
-/* Hero ctas — align right */
+/* Hero ctas */
 .hero-ctas { flex-direction: row-reverse; justify-content: flex-end; }
 
 /* Footer */
@@ -22,10 +34,15 @@ body {
 /* Text alignment */
 p, h1, h2, h3, label { text-align: right; }
 
+/* FAQ */
+.faq-question { text-align: right; }
+
 /* Form inputs */
 input, textarea { text-align: right; }
 
-/* Step numbers use Farsi numerals in data, no extra CSS needed */
-
-/* Sectors list — align right */
+/* Sectors */
 .sectors-list { justify-content: flex-end; }
+
+/* Overlay nav */
+.nav-overlay-header { flex-direction: row-reverse; }
+.nav-overlay-footer { flex-direction: row-reverse; }

@@ -12,39 +12,92 @@
   <link rel="icon" href="/vinova-preview/assets/images/logo-light.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bebas+Neue&family=Fragment+Mono&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="/vinova-preview/assets/css/main.css">
   
 </head>
 <body class="lang-en">
   <a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site-header" role="banner">
+
+<header class="site-header" id="site-header" role="banner">
   <div class="container nav-inner">
+
     <a href="/vinova-preview/" class="nav-logo" aria-label="Vinova home">
       <img src="/vinova-preview/assets/images/logo-light.png" alt="Vinova" width="32" height="32">
       <span class="nav-wordmark">Vinova</span>
     </a>
+
     <nav id="nav-menu" aria-label="Main navigation">
       <ul role="list">
         <li><a href="#services">Services</a></li>
+        <li><a href="/vinova-preview/work/">Our work</a></li>
         <li><a href="#process">How we work</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+
     <div class="nav-actions">
       <a href="/vinova-preview/fa/" class="lang-switch" aria-label="Switch to Farsi">فارسی</a>
       <a href="#contact" class="btn btn-primary nav-cta">Start a conversation</a>
     </div>
+
+    <button class="menu-toggle" id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="nav-overlay"
+            aria-label="Open navigation">
+      MENU
+    </button>
+
   </div>
 </header>
 
+<!-- Mobile nav overlay -->
+<div class="nav-overlay" id="nav-overlay"
+     role="dialog" aria-modal="true"
+     aria-label="Navigation"
+     hidden>
+
+  <div class="nav-overlay-header">
+    <a href="/vinova-preview/" class="nav-logo" aria-label="Vinova home" id="overlay-logo-link">
+      <img src="/vinova-preview/assets/images/logo-light.png" alt="Vinova" width="32" height="32">
+      <span class="nav-wordmark">Vinova</span>
+    </a>
+    <button class="menu-close" id="menu-close"
+            aria-label="Close navigation">
+      CLOSE
+    </button>
+  </div>
+
+  <nav class="nav-overlay-nav" aria-label="Mobile navigation">
+    <ul role="list">
+      <li><a href="#services" class="overlay-link">Services</a></li>
+      <li><a href="/vinova-preview/work/" class="overlay-link">Our work</a></li>
+      <li><a href="#process" class="overlay-link">How we work</a></li>
+      <li><a href="#contact" class="overlay-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav-overlay-footer">
+    <a href="/vinova-preview/fa/" class="lang-switch">فارسی</a>
+    <a href="#contact" class="btn btn-primary overlay-cta">Start a conversation</a>
+  </div>
+
+</div>
+
   <main id="main-content">
     
-<!-- 1. Hero -->
+<!-- 1. Hero
+     NOTE: hero background image is on Framer CDN.
+     Confirm licensing clearance before launch. Replace with self-hosted asset. -->
 <section class="hero" aria-labelledby="hero-heading">
-  <div class="container hero-inner">
-    <div class="hero-text">
+  <div class="hero-bg"
+       style="background-image: url('https://framerusercontent.com/images/MRuoFuMbnw5FFImDwyAVxU4sYs.jpg');"
+       role="presentation"
+       aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-content">
       <p class="eyebrow">Product &amp; UX Design Consultancy</p>
       <h1 id="hero-heading">Clearer digital experiences for complex products</h1>
       <p class="hero-body">We help B2B software teams and ambitious businesses research, design and build products that work — without overcomplicating the process.</p>
@@ -52,9 +105,6 @@
         <a href="#contact" class="btn btn-primary">Start a conversation</a>
         <a href="#process" class="btn btn-ghost">How we work</a>
       </div>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="hero-shape"></div>
     </div>
   </div>
 </section>
@@ -196,7 +246,43 @@
   </div>
 </section>
 
-<!-- 7. Process -->
+<!-- 7. Reviews — placeholder content, replace with real testimonials before launch -->
+<section class="section-reviews" aria-labelledby="reviews-heading">
+  <div class="container">
+    <p class="section-label">What clients say</p>
+    <h2 id="reviews-heading">In their words</h2>
+    <p class="reviews-notice">placeholder content — replace with approved testimonials before launch</p>
+    <ul class="reviews-grid" role="list">
+      
+      <li class="review-card placeholder-review">
+        <p class="review-quote">Vinova brought clarity to a product that had grown faster than its design. They asked the right questions, moved quickly and delivered something our users actually understood.</p>
+        <div class="review-attr">
+          <span class="review-name">Client A</span>
+          <span class="review-role">Head of Product, B2B Software</span>
+        </div>
+      </li>
+      
+      <li class="review-card placeholder-review">
+        <p class="review-quote">Working with Vinova felt genuinely collaborative. They treated our users&#39; problems as seriously as we did, and the resulting design reflected that.</p>
+        <div class="review-attr">
+          <span class="review-name">Client B</span>
+          <span class="review-role">Co-founder, Fintech</span>
+        </div>
+      </li>
+      
+      <li class="review-card placeholder-review">
+        <p class="review-quote">We needed a design partner who could work alongside our engineers without slowing them down. Vinova integrated into our sprint process from day one.</p>
+        <div class="review-attr">
+          <span class="review-name">Client C</span>
+          <span class="review-role">CTO, SaaS Platform</span>
+        </div>
+      </li>
+      
+    </ul>
+  </div>
+</section>
+
+<!-- 8. Process -->
 <section id="process" class="section-process" aria-labelledby="process-heading">
   <div class="container">
     <p class="section-label">How we work</p>
@@ -247,7 +333,86 @@
   </div>
 </section>
 
-<!-- 8. Enquiry form -->
+<!-- 9. FAQ -->
+<section class="section-faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <p class="section-label">Common questions</p>
+    <h2 id="faq-heading">Frequently asked</h2>
+    <div class="faq-list" role="list">
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-1-en">
+          <span>What size of project do you typically work on?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-1-en"
+             role="region"
+             aria-label="What size of project do you typically work on?">
+          <div class="faq-answer-inner">
+            <p>We work on projects of all sizes — from focused two-week audits to multi-month design and build engagements. The right scope is determined in our first conversation, based on what the problem actually needs.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-2-en">
+          <span>Do you work with early-stage startups or established businesses?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-2-en"
+             role="region"
+             aria-label="Do you work with early-stage startups or established businesses?">
+          <div class="faq-answer-inner">
+            <p>Both. We&#39;ve worked with pre-launch products and mature platforms undergoing redesign. What matters is that the problem is well-defined and the team is invested in getting it right.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-3-en">
+          <span>Can you work alongside our existing development team?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-3-en"
+             role="region"
+             aria-label="Can you work alongside our existing development team?">
+          <div class="faq-answer-inner">
+            <p>Yes — this is how most of our projects run. We produce design that is developer-ready and stay involved through implementation to ensure nothing is lost in handoff.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-item" role="listitem">
+        <button class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-4-en">
+          <span>Do you offer ongoing support after a project ends?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer"
+             id="faq-answer-4-en"
+             role="region"
+             aria-label="Do you offer ongoing support after a project ends?">
+          <div class="faq-answer-inner">
+            <p>Yes. Our ongoing partnership arrangement is designed exactly for this — we continue as a retained design partner after the main project concludes, available on a consistent basis.</p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- 10. Enquiry form -->
 <section id="contact" class="section-cta" aria-labelledby="cta-heading">
   <div class="container cta-inner">
     <div class="cta-text">
@@ -255,13 +420,7 @@
       <h2 id="cta-heading">Tell us about your project</h2>
       <p>Whether you have a clear brief or just a problem worth solving, we&#39;re happy to have an initial conversation.</p>
     </div>
-    <form
-      class="contact-form"
-      action="#"
-      method="POST"
-      novalidate
-      aria-label="Tell us about your project"
-    >
+    <form class="contact-form" action="#" method="POST" novalidate aria-label="Tell us about your project">
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <div class="form-group">
         <label for="form-name-en">Your name <span aria-hidden="true">*</span></label>
@@ -291,6 +450,7 @@
   </main>
   <footer class="site-footer" role="contentinfo">
   <div class="container footer-inner-simple">
+
     <div class="footer-brand">
       <a href="/vinova-preview/" class="nav-logo" aria-label="Vinova home">
         <img src="/vinova-preview/assets/images/logo-light.png" alt="Vinova" width="28" height="28">
@@ -299,14 +459,17 @@
       <p class="footer-tagline">A UK-based product design consultancy.</p>
       <p class="footer-location">United Kingdom</p>
     </div>
+
     <nav aria-label="Footer navigation">
       <ul role="list">
         <li><a href="#services">Services</a></li>
+        <li><a href="/vinova-preview/work/">Our work</a></li>
         <li><a href="#process">How we work</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="/vinova-preview/fa/" class="lang-switch">فارسی</a>
     </nav>
+
   </div>
   <div class="footer-base">
     <div class="container">
